@@ -1,0 +1,7 @@
+{
+  "name": "Bazamos Pay",
+  "description": "Uma plataforma profissional de classificados e pagamentos com design sofisticado, foco em segurança e anúncios VIP em 3D.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
